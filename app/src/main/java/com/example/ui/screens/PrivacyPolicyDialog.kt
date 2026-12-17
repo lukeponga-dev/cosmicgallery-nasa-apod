@@ -26,7 +26,7 @@ import androidx.compose.ui.window.Dialog
 @Composable
 fun PrivacyPolicyDialog(
     onDismissRequest: () -> Unit,
-    publicPolicyUrl: String = "https://github.com/developmentdesigns/cosmic-explorer/blob/main/privacy_policy.html"
+    publicPolicyUrl: String = "https://github.com/lukeponga-dev/cosmicgallery-nasa-apod/blob/main/PRIVACY_POLICY.md"
 ) {
     val context = LocalContext.current
     val scrollState = rememberScrollState()
