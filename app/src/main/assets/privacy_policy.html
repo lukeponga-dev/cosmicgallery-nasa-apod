@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Cosmic Explorer</title>
+    <style>
+        :root {
+            --bg-color: #070B14;
+            --surface-color: #0F172A;
+            --surface-border: #1E293B;
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+            --accent-cyan: #38BDF8;
+            --accent-purple: #A855F7;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 16px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--surface-color);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+        .header {
+            border-bottom: 1px solid var(--surface-border);
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+        }
+        .app-badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-cyan);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 16px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        h1 { font-size: 24px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+        .date { font-size: 13px; color: var(--text-secondary); }
+        h2 { font-size: 18px; color: var(--accent-cyan); margin-top: 22px; margin-bottom: 10px; }
+        p, li { color: var(--text-secondary); font-size: 14px; margin-bottom: 10px; }
+        ul { padding-left: 20px; margin-bottom: 14px; }
+        li { margin-bottom: 6px; }
+        strong { color: var(--text-primary); }
+        .highlight-box {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--accent-cyan);
+            padding: 12px 14px;
+            border-radius: 6px;
+            margin: 16px 0;
+        }
+        .contact-box {
+            background: rgba(168, 85, 247, 0.1);
+            border: 1px solid rgba(168, 85, 247, 0.25);
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 20px;
+        }
+        a { color: var(--accent-cyan); text-decoration: none; }
+        footer {
+            margin-top: 24px;
+            padding-top: 14px;
+            border-top: 1px solid var(--surface-border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="app-badge">Official Policy</span>
+            <h1>Privacy Policy for Cosmic Explorer</h1>
+            <p class="date">Last updated: December 17, 2026 • Effective Date: December 17, 2026</p>
+        </div>
+
+        <div class="highlight-box">
+            <p><strong>Summary:</strong> <strong>Cosmic Explorer (NASA APOD)</strong> does not collect, sell, or share personal identifiable information (PII). All user-created bookmarks and settings remain strictly on your local device.</p>
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy explains how <strong>Development Designs Ltd</strong> ("we", "us", or "our") handles information when you use the <strong>Cosmic Explorer</strong> mobile application ("App") on Android devices.</p>
+
+        <h2>2. Data Collection and Usage</h2>
+        <ul>
+            <li><strong>No User Accounts:</strong> You do not need to create an account, register, or provide any personal details to use the App.</li>
+            <li><strong>No Location Data:</strong> The App does not request, track, or collect your GPS or precise location.</li>
+            <li><strong>No Tracking or Advertising Identifiers:</strong> We do not use third-party advertising SDKs or tracking frameworks.</li>
+            <li><strong>Local-Only Bookmarks:</strong> Any astronomy pictures or videos you bookmark ("Save to Favorites") are stored locally on your device in a secure SQLite (Room) database.</li>
+        </ul>
+
+        <h2>3. Device Permissions</h2>
+        <ul>
+            <li><strong>INTERNET:</strong> Required to download daily astronomy imagery, video metadata, and descriptions from NASA's public servers, and to communicate with Firebase AI for the AI Cosmos Guide.</li>
+            <li><strong>ACCESS_NETWORK_STATE:</strong> Used to verify network connectivity to seamlessly provide cached offline content.</li>
+        </ul>
+
+        <h2>4. Third-Party Services</h2>
+        <ul>
+            <li><strong>NASA Open APIs:</strong> The App retrieves publicly accessible astronomical images, videos, and descriptions. Requests are standard HTTPS API queries and do not transmit personal user data.</li>
+            <li><strong>Google Firebase & Gemini AI:</strong> The AI Cosmos Guide feature uses Google Gemini models via Firebase to provide scientific answers. Prompts are used solely to generate answers and are not linked to user identities.</li>
+        </ul>
+
+        <h2>5. Data Retention and Deletion</h2>
+        <ul>
+            <li>You can delete individual bookmarked items in the <strong>Favorites</strong> tab using the delete button.</li>
+            <li>You can clear all application data at any time via Android Settings &gt; Apps &gt; Cosmic Explorer &gt; Storage &gt; Clear Storage.</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Cosmic Explorer is a family-friendly educational application. The App does not target or knowingly collect any personal identifiable information from children under 13 years of age.</p>
+
+        <h2>7. Security</h2>
+        <p>All network communications between the App and external services use industry-standard HTTPS/TLS encryption.</p>
+
+        <div class="contact-box">
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions regarding this Privacy Policy, please contact us at:</p>
+            <p><strong>Development Designs Ltd</strong><br>
+            Email: <a href="mailto:developmentdesignsltd@gmail.com">developmentdesignsltd@gmail.com</a><br>
+            Application: Cosmic Explorer (NASA APOD)<br>
+            Package: com.aistudio.cosmosexplorer.space</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Development Designs Ltd. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

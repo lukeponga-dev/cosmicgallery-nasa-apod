@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Gallery ",
+  "description": "Discover stunning astronomy pictures and videos of the day directly from NASA\u0027s official API with date selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
